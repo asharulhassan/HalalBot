@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Logs
+*.log
+logs/
+
+# Data files
+data/
+trained_models/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config and secrets
+config/
+*.json
+!requirements.txt
+
+# Temporary files
+*.tmp
+.cache/
+.pytest_cache/
+
+# ML models
+*.pkl
+*.joblib
+*.h5
+
+# Firebase credentials
+*firebase-adminsdk*.json
+
